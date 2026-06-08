@@ -1,0 +1,55 @@
+{
+  "id": "serpapi",
+  "name": "SerpApi",
+  "description": "Real-time search engine results API. Scrape Google and 45+ other engines (News, Images, Maps, Shopping, Scholar, Jobs, Trends, Bing, DuckDuckGo, YouTube, Walmart, eBay, and more) as structured JSON in a single GET request.",
+  "website": "https://serpapi.com",
+  "docsUrl": "https://serpapi.com/search-api",
+  "categories": [
+    "Web Search",
+    "Data Extraction",
+    "Developer Tools"
+  ],
+  "tags": [
+    "search",
+    "serp",
+    "google",
+    "scraping",
+    "news",
+    "maps",
+    "shopping",
+    "scholar",
+    "agents"
+  ],
+  "auth": "API key \u2014 api_key query parameter",
+  "pricing": "Subscription plans metered by searches/month",
+  "docs": {
+    "api": true,
+    "mcp": true,
+    "skill": true
+  },
+  "mcpTools": [
+    "serpapi_search",
+    "serpapi_google",
+    "serpapi_google_news",
+    "serpapi_google_images",
+    "serpapi_google_maps",
+    "serpapi_google_scholar",
+    "serpapi_google_shopping",
+    "serpapi_youtube",
+    "serpapi_account",
+    "serpapi_locations"
+  ],
+  "envVars": [
+    "SERPAPI_API_KEY"
+  ],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-search-endpoint.md",
+    "api-docs/02-api-reference/02-engines.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/serpapi",
+  "logo": "/logos/providers/serpapi.png"
+}
